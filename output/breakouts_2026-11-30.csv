@@ -1,0 +1,9 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+1962.1,18.41,10.78,4.98,True,1774.0,2017-08-18,3391,92.06,HALEOSLABS,HALEOS LABS LIMITED,NSE,HALEOSLABS.NS
+641.6,8.45,8.73,4.51,True,597.7,2005-09-12,7749,42.26,ICIL,Indo Count Industries Limited,NSE,ICIL.NS
+419.95,7.82,2.79,4.17,True,393.0,2016-09-16,3727,21.82,CUPID,Cupid Limited,NSE,CUPID.NS
+14759.0,6.36,2.94,3.53,True,14498.0,2006-09-14,7382,18.67,DYNAMATECH,Dynamatic Technologies Limited,NSE,DYNAMATECH.NS
+611.45,5.18,3.07,3.52,True,590.95,2025-02-04,664,15.91,AGARWALEYE,Dr. Agarwal's Health Care Limited,NSE,AGARWALEYE.NS
+377.6,4.89,2.44,2.69,True,376.2,1996-01-01,11291,11.95,FEDERALBNK,The Federal Bank  Limited,NSE,FEDERALBNK.NS
+1020.65,3.71,2.75,2.92,True,993.95,2025-07-21,497,10.2,ANTHEM,Anthem Biosciences Limited,NSE,ANTHEM.NS
+864.3,3.14,2.4,3.6,True,854.7,2024-07-02,881,7.53,ABDL,Allied Blenders and Distillers Limited,NSE,ABDL.NS
