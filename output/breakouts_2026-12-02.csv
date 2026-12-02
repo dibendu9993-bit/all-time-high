@@ -1,0 +1,6 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+2256.0,14.98,4.64,5.49,True,1987.9,2017-08-18,3393,69.5,HALEOSLABS,HALEOS LABS LIMITED,NSE,HALEOSLABS.NS
+357.1,7.63,6.52,5.69,True,332.85,2026-09-15,78,38.13,HEGAM,HEG Advanced Materials Limited,NSE,HEGAM.NS
+2540.1,10.34,3.24,5.52,True,2450.0,2018-03-22,3177,33.46,MACPOWER,Macpower CNC Machines Limited,NSE,MACPOWER.NS
+505.4,8.19,3.02,4.84,True,496.0,2026-10-01,62,24.75,AONESTEELS,A-One Steels India Limited,NSE,AONESTEELS.NS
+1910.3,4.22,3.75,3.83,True,1855.9,2022-06-03,1643,15.82,AETHER,Aether Industries Limited,NSE,AETHER.NS
