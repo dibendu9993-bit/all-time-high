@@ -1,0 +1,4 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+523.65,12.37,17.4,3.48,True,498.0,2026-08-19,106,61.86,BNALTD,B & A Limited,NSE,BNALTD.NS
+2412.4,6.93,6.4,5.52,True,2362.9,2017-08-18,3394,34.66,HALEOSLABS,HALEOS LABS LIMITED,NSE,HALEOSLABS.NS
+531.55,5.17,4.75,4.9,True,512.7,2026-10-01,63,24.55,AONESTEELS,A-One Steels India Limited,NSE,AONESTEELS.NS
