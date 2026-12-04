@@ -1,0 +1,6 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+1525.4,6.51,6.58,5.37,True,1462.0,2022-04-22,1687,32.54,KRISHNADEF,Krishna Defence And Allied Industries Limited,NSE,KRISHNADEF.NS
+632.85,5.03,7.96,2.88,True,616.2,2018-04-18,3152,25.14,KAPSTON,Kapston Services Limited,NSE,KAPSTON.NS
+258.05,4.92,9.97,4.19,True,252.0,2026-04-02,246,24.6,AEROPLANE,Amir Chand Jagdish Kumar (Exports) Limited,NSE,AEROPLANE.NS
+5180.3,3.98,3.05,3.29,True,5018.9,2019-10-16,2606,12.14,FLUOROCHEM,Gujarat Fluorochemicals Limited,NSE,FLUOROCHEM.NS
+549.8,4.99,1.64,3.46,True,523.65,2026-08-19,107,8.17,BNALTD,B & A Limited,NSE,BNALTD.NS
