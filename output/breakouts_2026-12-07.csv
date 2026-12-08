@@ -1,0 +1,6 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+696.55,10.07,19.89,3.35,True,637.0,2018-04-18,3155,50.33,KAPSTON,Kapston Services Limited,NSE,KAPSTON.NS
+5397.4,4.19,4.13,3.44,True,5200.0,2019-10-16,2609,17.31,FLUOROCHEM,Gujarat Fluorochemicals Limited,NSE,FLUOROCHEM.NS
+1101.6,5.68,2.58,2.95,True,1048.9,2025-07-21,504,14.67,ANTHEM,Anthem Biosciences Limited,NSE,ANTHEM.NS
+2752.0,6.17,1.59,3.32,True,2592.0,2016-12-19,3640,9.83,LAURUSLABS,Laurus Labs Limited,NSE,LAURUSLABS.NS
+4337.0,3.76,1.86,3.03,True,4249.0,2021-09-14,1910,7.0,ACUTAAS,Acutaas Chemicals Limited,NSE,ACUTAAS.NS
