@@ -1,0 +1,5 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+304.7,15.2,19.82,4.13,True,291.5,2024-08-16,844,75.99,MANCREDIT,Mangal Credit and Fincorp Limited,NSE,MANCREDIT.NS
+1974.7,5.1,2.07,4.07,True,1945.5,2022-06-03,1649,10.53,AETHER,Aether Industries Limited,NSE,AETHER.NS
+2032.9,4.97,1.61,3.28,True,2021.5,2025-05-06,581,7.97,ATHERENERG,Ather Energy Limited,NSE,ATHERENERG.NS
+1239.7,4.58,1.73,2.82,True,1208.9,2002-07-01,8926,7.93,ASAHIINDIA,Asahi India Glass Limited,NSE,ASAHIINDIA.NS
