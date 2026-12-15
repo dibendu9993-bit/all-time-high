@@ -1,0 +1,4 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+65.91,16.3,34.42,7.14,True,65.0,2026-08-18,119,81.52,HBPOR,HB Portfolio Limited,NSE,HBPOR.NS
+131.0,4.81,2.95,5.34,True,125.0,2026-04-20,239,14.2,BI,Bilcare Limited,NSE,BI.NS
+200.99,4.3,3.29,6.25,True,195.8,2015-03-30,4278,14.13,MANAKCOAT,Manaksia Coated Metals & Industries Limited,NSE,MANAKCOAT.NS
