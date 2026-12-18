@@ -1,0 +1,6 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+85.5,7.17,4.74,4.84,True,84.38,2026-04-20,242,34.01,ACSTECH,ACS Technologies Limited,NSE,ACSTECH.NS
+5264.5,7.55,2.64,4.84,True,5009.9,2003-09-12,8498,19.92,CENTUM,Centum Electronics Limited,NSE,CENTUM.NS
+179.85,5.0,2.63,4.93,True,172.0,2015-03-30,4281,13.12,MANAKSTEEL,Manaksia Steels Limited,NSE,MANAKSTEEL.NS
+1609.4,3.81,3.24,3.4,True,1566.8,2026-07-30,141,12.33,INDOMIM,INDO-MIM Limited,NSE,INDOMIM.NS
+246.12,4.28,2.18,2.84,True,242.88,2025-11-12,401,9.31,GROWW,Billionbrains Garage Ventures Limited,NSE,GROWW.NS
