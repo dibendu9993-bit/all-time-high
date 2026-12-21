@@ -1,0 +1,6 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+279.67,15.46,65.9,2.92,True,268.2,2025-05-28,572,77.28,BELRISE,Belrise Industries Limited,NSE,BELRISE.NS
+325.65,7.33,3.73,3.72,True,323.65,1997-09-16,10688,27.34,ENGINERSIN,Engineers India Limited,NSE,ENGINERSIN.NS
+89.65,4.85,5.25,4.85,True,86.9,2026-04-20,245,24.27,ACSTECH,ACS Technologies Limited,NSE,ACSTECH.NS
+5762.5,3.61,4.1,2.55,True,5696.0,2018-04-02,3185,14.83,HAL,Hindustan Aeronautics Limited,NSE,HAL.NS
+188.84,5.0,1.88,4.69,True,179.85,2015-03-30,4284,9.38,MANAKSTEEL,Manaksia Steels Limited,NSE,MANAKSTEEL.NS
