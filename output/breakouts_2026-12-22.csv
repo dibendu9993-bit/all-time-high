@@ -1,0 +1,3 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+175.4,6.75,7.79,5.19,True,171.49,2026-08-18,126,33.75,HALDYNGL,Haldyn Glass Limited,NSE,HALDYNGL.NS
+2860.0,6.3,3.2,2.76,True,2843.2,2016-12-19,3655,20.16,LAURUSLABS,Laurus Labs Limited,NSE,LAURUSLABS.NS
