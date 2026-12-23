@@ -1,0 +1,5 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+197.28,20.0,51.29,6.08,True,170.05,2026-08-18,127,100.0,SAICAPI,Sai Capital Limited,NSE,SAICAPI.NS
+172.9,11.2,18.45,5.6,True,164.39,2022-11-25,1489,56.02,ZIMLAB,Zim Laboratories Limited,NSE,ZIMLAB.NS
+1574.1,6.22,2.95,3.64,True,1528.7,2002-07-01,8941,18.34,AEGISLOG,Aegis Logistics Limited,NSE,AEGISLOG.NS
+2580.5,5.83,2.88,3.9,True,2537.8,2007-01-16,7281,16.78,LUMAXTECH,Lumax Auto Technologies Limited,NSE,LUMAXTECH.NS
