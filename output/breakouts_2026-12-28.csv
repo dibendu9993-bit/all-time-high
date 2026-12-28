@@ -1,0 +1,5 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+52.97,13.09,29.05,5.22,True,51.49,2026-10-30,59,65.44,INDTONER,Indian Toners & Developers Limited,NSE,INDTONER.NS
+1515.5,7.51,4.57,5.15,True,1480.0,2024-09-09,840,34.27,GALAPREC,Gala Precision Engineering Limited,NSE,GALAPREC.NS
+7624.5,4.85,4.99,3.56,True,7400.0,2018-07-02,3101,24.24,FINEORG,Fine Organic Industries Limited,NSE,FINEORG.NS
+2719.0,4.79,5.87,3.87,True,2624.9,2007-01-16,7286,23.93,LUMAXTECH,Lumax Auto Technologies Limited,NSE,LUMAXTECH.NS
