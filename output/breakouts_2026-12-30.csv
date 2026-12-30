@@ -1,0 +1,6 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+4720.5,7.26,9.38,3.7,True,4681.8,2025-08-05,512,36.3,CPPLUS,Aditya Infotech Limited,NSE,CPPLUS.NS
+14193.0,4.05,4.94,3.44,True,13830.0,2021-03-25,2106,19.99,CRAFTSMAN,Craftsman Automation Limited,NSE,CRAFTSMAN.NS
+1618.6,3.72,2.0,3.57,True,1598.0,2002-07-01,8948,7.44,AEGISLOG,Aegis Logistics Limited,NSE,AEGISLOG.NS
+3412.5,3.01,2.33,2.8,True,3355.2,2002-07-01,8948,7.01,GLENMARK,Glenmark Pharmaceuticals Limited,NSE,GLENMARK.NS
+253.88,3.49,1.62,2.72,True,247.64,2025-11-12,413,5.67,GROWW,Billionbrains Garage Ventures Limited,NSE,GROWW.NS
