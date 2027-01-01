@@ -1,0 +1,6 @@
+last_close,pct_change,volume_ratio,atr_pct,is_new_ath,prior_ath,listing_date,days_listed,momentum_score,symbol,name,exchange,ticker
+66.12,9.38,7.62,5.99,True,63.49,2026-04-20,256,46.9,BIRLAPREC,Birla Precision Technologies Limited,NSE,BIRLAPREC.NS
+171.88,9.04,4.68,6.23,True,163.7,2026-08-18,136,42.34,CGVAK,CG Vak Software & Exports Limited,NSE,CGVAK.NS
+289.15,4.03,2.7,3.84,True,285.0,2025-12-10,387,10.9,MEESHO,Meesho Limited,NSE,MEESHO.NS
+212.62,4.04,1.62,4.28,True,208.9,2025-09-17,471,6.54,URBANCO,Urban Company Limited,NSE,URBANCO.NS
+28100.0,3.31,1.76,3.12,True,27220.0,2019-08-19,2692,5.82,FORCEMOT,FORCE MOTORS LTD,NSE,FORCEMOT.NS
